@@ -1,0 +1,6 @@
+{
+  "name": "Roemic Group of Schools",
+  "description": "Roemic Group of Schools — Raising World-Class Learners Since 2006. Nursery, Primary, and Secondary Education in Apata, Ibadan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
