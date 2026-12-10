@@ -127,7 +127,7 @@ export default function Navbar({ activeSection }: NavbarProps) {
             ))}
             <div className="pt-2">
               <a
-                href="#admissions"
+                href="#/admissions"
                 onClick={handleLinkClick}
                 className="flex items-center justify-center w-full py-3 px-4 text-base font-semibold text-white bg-[#D8367B] hover:bg-[#B82866] rounded-md transition-colors"
               >
