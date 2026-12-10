@@ -118,7 +118,7 @@ export default function Hero({ onOpenProspectus }: HeroProps) {
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
-                  href="#admissions"
+                  href="#/admissions"
                   className="inline-flex items-center gap-2.5 px-7 py-3.5 text-sm sm:text-base font-semibold text-white bg-[#D8367B] hover:bg-[#B82866] rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                 >
                   Apply for Admission
