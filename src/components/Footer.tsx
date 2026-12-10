@@ -40,27 +40,27 @@ export default function Footer({ onOpenProspectus }: FooterProps) {
             </h4>
             <ul className="space-y-2.5 text-sm">
               <li>
-                <a href="#home" className="hover:text-white transition-colors">
+                <a href="#/home" className="hover:text-white transition-colors">
                   Home
                 </a>
               </li>
               <li>
-                <a href="#about" className="hover:text-white transition-colors">
+                <a href="#/about" className="hover:text-white transition-colors">
                   About Us
                 </a>
               </li>
               <li>
-                <a href="#events" className="hover:text-white transition-colors">
+                <a href="#/events" className="hover:text-white transition-colors">
                   Events
                 </a>
               </li>
               <li>
-                <a href="#testimonials" className="hover:text-white transition-colors">
+                <a href="#/about" className="hover:text-white transition-colors">
                   Testimonials
                 </a>
               </li>
               <li>
-                <a href="#admissions" className="hover:text-white transition-colors">
+                <a href="#/admissions" className="hover:text-white transition-colors">
                   Admissions
                 </a>
               </li>
