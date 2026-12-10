@@ -105,7 +105,7 @@ export default function AdmissionsAndContact({
               Admission Inquiry
             </h3>
             <p className="mt-2 text-sm text-stone-600 leading-relaxed">
-              Complete the brief form below to prepare your admission enquiry and connect directly with our Admissions Office via WhatsApp or Email.
+              Complete the brief form below to send your admission inquiry and connect directly with our Admissions Office via WhatsApp or Email.
             </p>
 
             {submitted ? (
@@ -299,7 +299,7 @@ export default function AdmissionsAndContact({
                   type="submit"
                   className="w-full sm:w-auto px-7 py-3 text-sm font-semibold text-white bg-[#D8367B] hover:bg-[#B82866] rounded-md transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#661D6B]"
                 >
-                  Prepare Admission Inquiry
+                  Send Inquiry
                 </button>
               </form>
             )}
