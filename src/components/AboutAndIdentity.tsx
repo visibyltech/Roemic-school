@@ -198,7 +198,7 @@ export default function AboutAndIdentity() {
               </p>
               <div className="mt-6">
                 <a
-                  href="#admissions"
+                  href="#/admissions"
                   className="inline-flex items-center text-sm font-semibold text-[#661D6B] hover:text-[#D8367B] underline underline-offset-4 transition-colors"
                 >
                   Begin your child’s admission journey →
