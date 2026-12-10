@@ -7,11 +7,13 @@ interface NavbarProps {
 }
 
 const NAV_LINKS = [
-  { label: 'Home', href: '#home', id: 'home' },
-  { label: 'About Us', href: '#about', id: 'about' },
-  { label: 'Events', href: '#events', id: 'events' },
-  { label: 'Testimonials', href: '#testimonials', id: 'testimonials' },
-  { label: 'Contact', href: '#contact', id: 'contact' },
+  { label: 'Home', href: '#/home', id: 'home' },
+  { label: 'About Us', href: '#/about', id: 'about' },
+  { label: 'Academics', href: '#/academics', id: 'academics' },
+  { label: 'Gallery & Events', href: '#/events', id: 'events' },
+  
+  { label: 'Admissions', href: '#/admissions', id: 'admissions' },
+  { label: 'Contact', href: '#/contact', id: 'contact' },
 ];
 
 export default function Navbar({ activeSection }: NavbarProps) {
@@ -41,7 +43,7 @@ export default function Navbar({ activeSection }: NavbarProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-8">
         {/* Zone 1: Single-line Brand Wordmark + Official Logo */}
         <a
-          href="#home"
+          href="#/home"
           className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D8367B] rounded-sm"
         >
           <img
@@ -87,7 +89,7 @@ export default function Navbar({ activeSection }: NavbarProps) {
         {/* Zone 3: Single Primary Action + Mobile Trigger */}
         <div className="flex items-center gap-3 shrink-0">
           <a
-            href="#admissions"
+            href="#/admissions"
             className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-[#D8367B] hover:bg-[#B82866] rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#661D6B]"
           >
             Admissions
